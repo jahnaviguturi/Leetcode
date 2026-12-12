@@ -199,6 +199,7 @@
 | [0050-powx-n](https://github.com/jahnaviguturi/Leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/jahnaviguturi/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/jahnaviguturi/Leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/jahnaviguturi/Leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/jahnaviguturi/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/jahnaviguturi/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/jahnaviguturi/Leetcode/tree/master/0231-power-of-two) |
@@ -405,6 +406,7 @@
 | [0005-longest-palindromic-substring](https://github.com/jahnaviguturi/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/jahnaviguturi/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jahnaviguturi/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/jahnaviguturi/Leetcode/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/jahnaviguturi/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jahnaviguturi/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/jahnaviguturi/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -615,6 +617,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/jahnaviguturi/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/jahnaviguturi/Leetcode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/jahnaviguturi/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Ternary Search
