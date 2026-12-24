@@ -209,6 +209,7 @@
 | [0258-add-digits](https://github.com/jahnaviguturi/Leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/jahnaviguturi/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/jahnaviguturi/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/jahnaviguturi/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/jahnaviguturi/Leetcode/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/jahnaviguturi/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/jahnaviguturi/Leetcode/tree/master/0509-fibonacci-number) |
@@ -398,6 +399,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/jahnaviguturi/Leetcode/tree/master/0319-bulb-switcher) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/jahnaviguturi/Leetcode/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 ## Combinatorics
 |  |
